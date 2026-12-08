@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #102d4f;
+    padding: 15px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: white;
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #55c2ff;
+}
+
+.banner {
+    min-height: 420px;
+    background: linear-gradient(
+        rgba(10, 35, 65, 0.8),
+        rgba(10, 35, 65, 0.8)
+    ),
+    url("https://images.unsplash.com/photo-1547683905-f686c993aae5")
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+}
+
+.banner-content {
+    max-width: 650px;
+}
+
+.banner h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1684d6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background-color: #0864aa;
+}
+
+.btn-light {
+    background-color: white;
+    color: #102d4f;
+}
+
+.welcome {
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.welcome h2 {
+    color: #102d4f;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.portals {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.portals h2,
+.risk-section h2,
+.how-section h2 {
+    color: #102d4f;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px #bbb;
+}
+
+.card h3 {
+    color: #102d4f;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card a {
+    display: inline-block;
+    background-color: #1684d6;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.card a:hover {
+    background-color: #102d4f;
+}
+
+.risk-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.risk-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.risk-card {
+    cursor: pointer;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #ddd;
+    border-top: 5px solid;
+}
+
+.high {
+    border-color: red;
+}
+
+.medium {
+    border-color: orange;
+}
+
+.low {
+    border-color: green;
+}
+
+.high h4 {
+    color: red;
+}
+
+.medium h4 {
+    color: orange;
+}
+
+.low h4 {
+    color: green;
+}
+
+.alert-link {
+    margin-top: 25px;
+}
+
+.alert-link a {
+    color: #1684d6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.how-section {
+    background-color: white;
+    padding: 45px 10%;
+    margin: 30px 7%;
+    border-radius: 10px;
+}
+
+.how-section li {
+    margin: 12px 0;
+}
+
+footer {
+    background-color: #102d4f;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .risk-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 8px;
+        display: inline-block;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .how-section {
+        margin: 20px 4%;
+        padding: 30px 6%;
+    }
+}

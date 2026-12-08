@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelter Manager | SafeCity</title>
+    <link rel="stylesheet" href="Css/shelter.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SafeCity</h1>
+        <p>Disaster Response and Evacuation Management System</p>
+        <p class="top-links"><a href="index.html">Home</a> | <a href="shelters.html">Shelters</a> | <a href="alerts.html">Alerts</a> | <a href="login.html">Logout</a></p>
+    </header>
+
+    <nav class="tabs">
+        <button id="dashboardBtn">Dashboard</button>
+        <button id="evacueesBtn">Evacuees</button>
+        <button id="occupancyBtn">Occupancy</button>
+        <button id="inventoryBtn">Inventory</button>
+        <button id="requestsBtn">Supply Requests</button>
+        <button id="reportsBtn">Reports</button>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+
+            <h2>Shelter Manager Dashboard</h2>
+            <p>Welcome to the SafeCity Shelter Management Panel.</p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Current Evacuees</h3>
+                    <p id="evacueeCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Shelter Capacity</h3>
+                    <p id="shelterCapacity">200</p>
+                </div>
+
+                <div class="card">
+                    <h3>Available Spaces</h3>
+                    <p id="availableSpaces">200</p>
+                </div>
+
+            </div>
+
+            <h3>Shelter Information</h3>
+            <p>Shelter Name: Community Hall A</p>
+            <p>Location: Dhaka</p>
+            <p>Maximum Capacity: 200 people</p>
+
+        </section>
+
+        <section id="evacuees" class="hidden">
+
+            <h2>Evacuee Registration</h2>
+
+            <form id="evacueeForm">
+
+                <label>Evacuee Name</label>
+                <input type="text" id="evacueeName" required>
+
+                <label>Household Size</label>
+                <input type="number" id="householdSize" min="1" required>
+
+                <label>Special Assistance Requirements</label>
+                <input type="text" id="assistance">
+
+                <button type="submit">Register Evacuee</button>
+
+            </form>
+
+            <h3>Registered Evacuees</h3>
+            <div id="evacueeList"></div>
+
+        </section>
+
+
+        <section id="occupancy" class="hidden">
+
+            <h2>Shelter Occupancy</h2>
+
+            <p>Maximum Capacity: 200</p>
+            <p>Current Evacuees: <span id="occupancyCount">0</span></p>
+            <p>Available Spaces: <span id="occupancyAvailable">200</span></p>
+
+            <p id="shelterStatus">Shelter Status: Available</p>
+
+            <h3>Record Departure</h3>
+
+            <label>Number of People Departing</label>
+            <input type="number" id="departureCount" min="1">
+
+            <button type="button" id="departureBtn">Record Departure</button>
+
+        </section>
+
+
+        <section id="inventory" class="hidden">
+
+            <h2>Shelter Inventory</h2>
+
+            <form id="inventoryForm">
+
+                <label>Supply Name</label>
+
+                <select id="supplyName">
+                    <option value="Food">Food</option>
+                    <option value="Drinking Water">Drinking Water</option>
+                    <option value="Blankets">Blankets</option>
+                    <option value="Medical Supplies">Medical Supplies</option>
+                </select>
+
+                <label>Quantity</label>
+                <input type="number" id="supplyQuantity" min="1" required>
+
+                <button type="submit">Update Inventory</button>
+
+            </form>
+
+            <h3>Available Supplies</h3>
+            <div id="inventoryList"></div>
+
+        </section>
+
+
+        <section id="requests" class="hidden">
+
+            <h2>Request Additional Supplies</h2>
+
+            <form id="requestForm">
+
+                <label>Supply Required</label>
+                <input type="text" id="requestedSupply" required>
+
+                <label>Required Quantity</label>
+                <input type="number" id="requestedQuantity" min="1" required>
+
+                <label>Reason for Request</label>
+                <textarea id="requestReason" required></textarea>
+
+                <button type="submit">Submit Request</button>
+
+            </form>
+
+            <div id="requestMessage"></div>
+
+        </section>
+
+
+        <section id="reports" class="hidden">
+
+            <h2>Submit Shelter Report</h2>
+
+            <form id="reportForm">
+
+                <label>Report Category</label>
+
+                <select id="reportCategory">
+                    <option value="Overcrowding">Overcrowding</option>
+                    <option value="Sanitation">Sanitation</option>
+                    <option value="Damaged Facilities">Damaged Facilities</option>
+                    <option value="Safety Concerns">Safety Concerns</option>
+                </select>
+
+                <label>Report Details</label>
+                <textarea id="reportDetails" required></textarea>
+
+                <button type="submit">Submit Report</button>
+
+            </form>
+
+            <div id="reportMessage"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SafeCity - Disaster Response System</p>
+    </footer>
+
+    <script src="JavaScript/shelter.js"></script>
+
+</body>
+</html>

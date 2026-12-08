@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    color: black;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(58, 40, 163);
+    color: white;
+    padding: 15px 30px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    display: none;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+}
+
+h2 {
+    color: rgb(58, 40, 163);
+    margin-top: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+th {
+    background-color: rgb(19, 17, 106);
+    color: white;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: whitesmoke;
+}
+
+input, select, textarea {
+    padding: 6px;
+    border: 1px solid darkgray;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+button {
+    background-color: rgb(65, 34, 178);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(0, 9, 139);
+}
+
+.message {
+    color: green;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    header {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

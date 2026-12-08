@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rescue Team Dashboard | SafeCity</title>
+    <link rel="stylesheet" href="Css/rescue.css">
+</head>
+<body>
+    <header>
+        <h1>Rescue Team Member Dashboard</h1>
+        <nav><a href="index.html">Home</a> | <a href="alerts.html">Alerts</a> | <a href="login.html">Logout</a></nav>
+    </header>
+    <hr>
+    <main>
+        <p>View assigned missions and report conditions from the field.</p>
+        <section>
+            <h2>Assigned Missions</h2>
+            <table border="1" cellpadding="6">
+                <thead><tr><th>Mission ID</th><th>Location</th><th>Task</th><th>Priority</th><th>Status</th></tr></thead>
+                <tbody>
+                    <tr><td>MS-101</td><td>North District</td><td>Evacuate residents</td><td>High</td><td>Accepted</td></tr>
+                    <tr><td>MS-102</td><td>River Road</td><td>Deliver medical kits</td><td>Medium</td><td>On the way</td></tr>
+                </tbody>
+            </table>
+            <form action="#" method="get">
+                <p><label for="mission">Mission:</label>
+                    <select id="mission" name="mission"><option>MS-101</option><option>MS-102</option></select>
+                </p>
+                <p><label for="mission-status">Update status:</label>
+                    <select id="mission-status" name="status"><option>Accepted</option><option>On the way</option><option>Completed</option></select>
+                </p>
+                <button type="submit">Submit Status (demo)</button>
+            </form>
+        </section>
+        <section>
+            <h2>Team Availability</h2>
+            <form action="#" method="get">
+                <p><label for="availability">Availability:</label>
+                    <select id="availability" name="availability"><option>Available</option><option>Busy</option><option>Unavailable</option></select>
+                </p>
+                <p><label for="current-area">Current neighborhood:</label><br><input id="current-area" name="current-area" placeholder="Enter current area"></p>
+                <button type="submit">Update Team Information</button>
+            </form>
+        </section>
+        <section>
+            <h2>Submit Field Report</h2>
+            <form action="#" method="get">
+                <p><label for="report-area">Location / neighborhood:</label><br><input id="report-area" name="area" required></p>
+                <p><label for="hazard">Road condition or hazard:</label><br><select id="hazard" name="hazard"><option>Road open</option><option>Road blocked</option><option>Flooding</option><option>Building damage</option><option>Other hazard</option></select></p>
+                <p><label for="rescued">Number of people rescued:</label><br><input type="number" id="rescued" name="rescued" min="0"></p>
+                <p><label for="report-notes">Additional notes:</label><br><textarea id="report-notes" name="notes" rows="5" cols="40"></textarea></p>
+                <button type="submit">Submit Report (demo)</button>
+            </form>
+        </section>
+        <section>
+            <h2>Request Supplies</h2>
+            <form action="#" method="get">
+                <p><label for="supply-type">Supply type:</label><br><select id="supply-type" name="supply"><option>Medical kits</option><option>Food</option><option>Drinking water</option><option>Blankets</option></select></p>
+                <p><label for="supply-quantity">Quantity:</label><br><input type="number" id="supply-quantity" name="quantity" min="1"></p>
+                <button type="submit">Request Supplies (demo)</button>
+            </form>
+        </section>
+    </main>
+<script src="JavaScript/rescue.js"></script>
+</body>
+</html>

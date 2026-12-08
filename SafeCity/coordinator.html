@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Coordinator Dashboard | SafeCity</title>
+    <link rel="stylesheet" href="Css/coordinator.css">
+</head>
+<body>
+    <header>
+        <h1>Emergency Coordinator Dashboard</h1>
+        <nav><a href="index.html">Home</a> | <a href="alerts.html">Alerts</a> | <a href="shelters.html">Shelters</a> | <a href="login.html">Logout</a></nav>
+    </header>
+    <hr>
+    <main>
+        <p>Welcome, Emergency Coordinator. Manage response activities from this portal.</p>
+        <section>
+            <h2>Disaster Scenario Control</h2>
+            <form action="#" method="get">
+                <p><label for="scenario">Scenario type:</label>
+                    <select id="scenario" name="scenario"><option>Flood</option><option>Cyclone</option><option>Earthquake</option></select>
+                </p>
+                <p><label for="speed">Simulation speed:</label>
+                    <select id="speed" name="speed"><option>Slow</option><option>Normal</option><option>Fast</option></select>
+                </p>
+                <button type="button">Start Scenario</button>
+                <button type="button">Pause Scenario</button>
+                <button type="reset">Reset Options</button>
+            </form>
+            <p>Scenario controls are interface examples only; no simulation runs in HTML.</p>
+        </section>
+        <section>
+            <h2>Manage a Shelter</h2>
+            <form action="#" method="get">
+                <p><label for="shelter-name">Shelter name:</label><br><input id="shelter-name" name="shelter-name" required></p>
+                <p><label for="capacity">Total capacity:</label><br><input type="number" id="capacity" name="capacity" min="0"></p>
+                <p><label for="food-stock">Food stock (units):</label><br><input type="number" id="food-stock" name="food-stock" min="0"></p>
+                <button type="submit">Save Shelter Details</button>
+            </form>
+        </section>
+        <section>
+            <h2>Road Status</h2>
+            <table border="1" cellpadding="6">
+                <thead><tr><th>Road</th><th>Area</th><th>Status</th><th>Action (demo)</th></tr></thead>
+                <tbody>
+                    <tr><td>River Road</td><td>North District</td><td>Closed</td><td><button type="button">Reopen</button></td></tr>
+                    <tr><td>Central Avenue</td><td>Central District</td><td>Open</td><td><button type="button">Close</button></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Rescue Team Approval</h2>
+            <table border="1" cellpadding="6">
+                <thead><tr><th>Team</th><th>Area</th><th>Approval Status</th><th>Action</th></tr></thead>
+                <tbody><tr><td>Team Alpha</td><td>North District</td><td>Pending</td><td><button type="button">Approve</button></td></tr></tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Response Summary (sample)</h2>
+            <ul><li>Evacuees assisted: 120</li><li>Open shelters: 4</li><li>Pending help requests: 12</li><li>Reported supply shortages: 3</li></ul>
+        </section>
+    </main>
+    <script src="JavaScript/coordinator.js"></script>
+</body>
+</html>

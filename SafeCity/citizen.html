@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Portal | SafeCity</title>
+    <link rel="stylesheet" href="Css/citizen.css">
+</head>
+<body>
+   
+    <header>
+        <h1>Citizen Portal</h1>
+
+        <nav><a href="index.html">Home</a> | <a href="shelters.html">Find Shelters</a> | <a href="alerts.html">Alerts</a> | <a href="login.html">Logout</a></nav>
+        
+    </header>
+    <hr>
+
+   
+    <main>
+        <p>Check sample neighborhood alerts, explore shelter information, and submit a request for assistance.</p>
+
+        
+        <section>
+
+            <h2>Neighborhood Risk Information</h2>
+
+            <form action="#" method="get">
+                <p><label for="neighborhood">Choose neighborhood:</label><br>
+
+                    <select id="neighborhood" name="neighborhood"><option>North District</option><option>Central District</option><option>South District</option></select>
+                </p>
+                <button type="submit">View Area (demo)</button>
+            </form>
+
+            <table border="1" cellpadding="6">
+                <thead><tr><th>Neighborhood</th><th>Risk</th><th>Advice</th></tr></thead>
+
+                <tbody>
+                    <tr><td>North District</td><td>High</td><td>Avoid low-lying roads and follow official instructions.</td></tr>
+
+                    <tr><td>Central District</td><td>Medium</td><td>Keep emergency supplies ready.</td></tr>
+
+                    <tr><td>South District</td><td>Low</td><td>Continue to monitor alerts.</td></tr>
+                </tbody>
+
+            </table>
+
+            <p>Risk information is static sample data. This page does not calculate a live risk level or route.</p>
+
+        </section>
+
+   
+        <section>
+
+            <h2>Find a Shelter</h2>
+            <p><a href="shelters.html">View shelter list, capacity, and available supplies</a>.</p>
+
+        </section>
+
+       
+        <section>
+            <h2>Request Help</h2>
+
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Help Request Details</legend>
+
+                    <p><label for="citizen-name">Your name:</label><br><input id="citizen-name" name="name" required></p>
+
+                    <p><label for="help-location">Current location / neighborhood:</label><br><input id="help-location" name="location" required></p>
+
+                    <p><label for="people-count">Number of people needing help:</label><br><input type="number" id="people-count" name="people" min="1" required></p>
+
+                    <p><label for="need-type">Type of help:</label><br><select id="need-type" name="need"><option>Rescue</option><option>Medical</option><option>Food</option></select></p>
+
+                    <p><label for="help-details">Details:</label><br><textarea id="help-details" name="details" rows="4" cols="40"></textarea></p>
+
+                    <button type="submit">Submit Help Request (demo)</button>
+
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+
+            </form>
+        </section>
+
+        
+        <section>
+
+            <h2>My Help Requests (sample)</h2>
+
+            <table border="1" cellpadding="6">
+
+                <thead><tr><th>Request ID</th><th>Name</th><th>Location</th><th>People</th><th>Type</th><th>Status</th></tr></thead>
+
+                <tbody><tr><td>HR-204</td><td>Sample Citizen</td><td>North District</td><td>3</td><td>Medical</td><td>Assigned to a team</td></tr><tr><td>HR-205</td><td>Sample Citizen</td><td>Central District</td><td>2</td><td>Food</td><td>Pending</td></tr></tbody>
+
+            </table>
+
+        </section>
+
+       
+        <section>
+
+            <h2>Safety Confirmation</h2>
+
+            <form action="#" method="get">
+                <p><label><input type="checkbox" name="self-safe"> I confirm that I am safe.</label></p>
+                <p><label><input type="checkbox" name="family-safe"> I confirm that my family members are safe.</label></p>
+                <button type="submit">Submit Safety Confirmation (demo)</button>
+            </form>
+
+        </section>
+    </main>
+
+  
+    <script src="JavaScript/citizen.js"></script>
+</body>
+</html>

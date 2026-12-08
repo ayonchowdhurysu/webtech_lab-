@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | SafeCity</title>
+    <link rel="stylesheet" href="Css/registration.css">
+    <script src="JavaScript/registration.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Create a SafeCity Account</h1>
+        <nav><a href="index.html">Home</a> | <a href="login.html">Login</a></nav>
+    </header>
+    <hr>
+    <main>
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p><label for="fullname">Full name:</label><br><input type="text" id="fullname" name="fullname" required></p>
+                <p><label for="reg-email">Email:</label><br><input type="email" id="reg-email" name="email" required></p>
+                <p><label for="phone">Phone number:</label><br><input type="tel" id="phone" name="phone" required></p>
+                <p><label for="address">Area / neighborhood:</label><br><input type="text" id="address" name="address" required></p>
+            </fieldset>
+            <fieldset>
+                <legend>Account Information</legend>
+                <p><label for="new-password">Create password:</label><br><input type="password" id="new-password" name="password" required></p>
+                <p><label for="user-role">Register as:</label><br>
+                    <select id="user-role" name="role" required>
+                        <option value="">Select a user type</option>
+                        <option>Citizen</option>
+                        <option>Rescue Team Member</option>
+                        <option>Shelter Manager</option>
+                        <option>Emergency Coordinator</option>
+                    </select>
+                </p>
+            </fieldset>
+            <p><button type="submit">Register</button> <button type="reset">Reset Form</button></p>
+        </form>
+        <p>Already registered? <a href="login.html">Login here</a>.</p>
+        
+    </main>
+</body>
+</html>

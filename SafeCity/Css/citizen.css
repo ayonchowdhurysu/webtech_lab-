@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(244, 246, 248);
+    color: rgb(34, 34, 34);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgb(221, 221, 221);
+    margin: 16px 0;
+}
+
+header {
+    background: rgb(30, 58, 138);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+}
+
+nav a {
+    color: rgb(191, 219, 254);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    background: white;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    border: 1px solid rgb(221, 221, 221);
+}
+
+h2 {
+    margin-top: 0;
+    color: rgb(30, 58, 138);
+}
+
+fieldset {
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 6px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th, td {
+    border: 1px solid rgb(204, 204, 204);
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(226, 232, 240);
+}
+
+input[type="text"], input:not([type]), input[type="number"], select, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background: rgb(37, 99, 235);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background: rgb(100, 116, 139);
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
